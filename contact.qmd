@@ -1,0 +1,14 @@
+---
+title: "Contact"
+---
+
+<h1 style="text-align:center; color:#1a73e8; margin-bottom: 40px;">Contact Me</h1>
+
+<div class="contact-card">
+<p><strong>Email:</strong> <a href="mailto:mingthetpaing@parami.edu.mm">mingthetpaing@parami.edu.mm</a></p>
+<p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ming-thet-paing-611401192/" target="_blank">https://www.linkedin.com/in/ming-thet-paing-611401192/</a></p>
+<p><strong>WhatsApp:</strong> <a href="https://wa.me/66500083959" target="_blank">+66-650083959</a></p>
+</div>
+
+<h2 style="color:#1a73e8; margin-top: 40px;">Get In Touch</h2>
+<p>If you’d like to collaborate, discuss projects, or just say hi, feel free to reach out using any of the above methods. I look forward to connecting!</p>

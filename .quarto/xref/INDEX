@@ -1,0 +1,32 @@
+{
+  "about.qmd": {
+    "about.html": "f7e99184"
+  },
+  "index.qmd": {
+    "index.html": "ae73c6dd"
+  },
+  "projects.qmd": {
+    "projects.html": "42493a52"
+  },
+  "experience.qmd": {
+    "experience.html": "fd0702f1"
+  },
+  "honours.qmd": {
+    "honours.html": "f29111d6"
+  },
+  "cv.qmd": {
+    "cv.html": "80c7ea85"
+  },
+  "journey.qmd": {
+    "journey.html": "745bea94"
+  },
+  "resume.qmd": {
+    "resume.html": "024bf932"
+  },
+  "contact.qmd": {
+    "contact.html": "aecd3b4d"
+  },
+  "experince.qmd": {
+    "experince.html": "53c56b7d"
+  }
+}

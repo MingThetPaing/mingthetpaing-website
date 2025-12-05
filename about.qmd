@@ -1,0 +1,70 @@
+# about.qmd
+---
+title: "About Me"
+---
+
+## International Exchanges
+<div class="timeline">
+  <div class="timeline-item left">
+    <div class="timeline-content">
+      **Youth Environment Camp at National University of Singapore**  
+      2022
+    </div>
+  </div>
+  <div class="timeline-item right">
+    <div class="timeline-content">
+      **YSEALI Academic Fellowship at University of Nebraska Omaha**  
+      2023
+    </div>
+  </div>
+  <div class="timeline-item left">
+    <div class="timeline-content">
+      **Youth Ecosperity Dialogue at Singapore Management University**  
+      2023
+    </div>
+  </div>
+  <div class="timeline-item right">
+    <div class="timeline-content">
+      **ASEAN Seeds For the Future at Huawei**  
+      2024
+    </div>
+  </div>
+  <div class="timeline-item left">
+    <div class="timeline-content">
+      **Summer Scholar at United States Institute of Peace**  
+      2024
+    </div>
+  </div>
+  <div class="timeline-item right">
+    <div class="timeline-content">
+      **ASEAN Foundation Model ASEAN Meeting Plus Australia**  
+      2024
+    </div>
+  </div>
+</div>
+
+## Skills and Interests
+
+### Technical Skills
+<span class="skill-tag">Research and Data Collection</span>
+<span class="skill-tag">Data Analysis and Visualization (MS Office, Python, SQL, R programming, Power BI)</span>
+<span class="skill-tag">Data Management</span>
+<span class="skill-tag">Documentation & Reporting</span>
+<span class="skill-tag">Cloud & Collaboration Tools</span>
+
+### Soft Skills
+<span class="skill-tag">Critical thinking</span>
+<span class="skill-tag">Communication and Organizational Skills</span>
+<span class="skill-tag">Problem Solving</span>
+<span class="skill-tag">Public Speaking</span>
+<span class="skill-tag">Adaptability</span>
+
+### Languages
+<span class="skill-tag">Burmese (native)</span>
+<span class="skill-tag">English (proficient)</span>
+
+### Interests
+<span class="skill-tag">Youth Empowerment</span>
+<span class="skill-tag">Digital Solutions</span>
+<span class="skill-tag">Educational Development</span>
+<span class="skill-tag">Volunteering</span>

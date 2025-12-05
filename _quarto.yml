@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Ming Thet Paing"
+  navbar:
+    background: "#ffffffdd"
+    foreground: "#1a1a1a"
+    pinned: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "CV/Resume"
+        href: cv.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Contact"
+        href: contact.qmd
+
+format:
+  html:
+    theme: lux
+    css: styles.css
+    toc: false
+
+smooth-scroll: true

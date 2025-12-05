@@ -1,0 +1,65 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Projects\n\n\n\n\nEda: AI-Powered Educational Assistant\n\n\nA Telegram chatbot that automates school administration, student support, and course scheduling with agentic AI for efficient educational management.\n\n\n\n\nSolo Leveling Self-Improvement Gamification\n\n\nAn interactive Python tool that turns personal goals into gamified missions with XP rewards and leveling to motivate self-improvement.\n\nView Project\n\n\n\nObesity Risk Prediction Web App\n\n\nA Streamlit app that predicts obesity risk from health inputs, offering quick insights for preventive wellness.\n\nView Project\n\n\n\nFinancial Transactions Analysis & Credit Limit Prediction\n\n\nA collaborative R project analyzing transaction data to uncover patterns and predict credit limits with visualizations.\n\nView Project\n\n\n\nHateful Speech Detection with Flask\n\n\nA Flask web app for real-time detection of hateful comments to enhance online safety and moderation.\n\nView Project\n\n\n\nFlask Web App with KNN for Online Retail Dataset\n\n\nA machine learning app using KNN to analyze retail data for customer insights and predictions.\n\nView Project\n\n\n\nScraping Flipkart Product Info Using Selenium\n\n\nA Selenium script automating the extraction of Flipkart product details for e-commerce research.\n\nView Project\n\n\n\nData Analysis and Visualization of Airbnb Rental Dataset\n\n\nA Python project exploring Airbnb listings to reveal pricing and location trends through visualizations.\n\nView Project"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV / Resume",
+    "section": "",
+    "text": "Education\n\n\nParami University\n\n\nBachelor of Arts (BA) in Statistics and Data Science, GPA 3.6/4 (June 2026)\n\n\nRelevant Coursework: Programming with Python, Data Structure and Algorithm, Data Communication and Ethics, Data Management, Machine Learning\n\n\n\n\nExperience\n\n\nSynergy Solutions — Director of Operations and Logistics (Aug 2025 - Present)\n\n\n\nArchitected a comprehensive Google Workspace data pipeline using AppScript to automate scheduling and grade aggregation for 15 classes, processing over 50,000 data points to drive real-time decision-making via master dashboards.\n\n\nEngineered automated ETL processes to generate individual student portfolios, and flag data anomalies, significantly reducing administrative overhead for term reporting.\n\n\nDesigned and deployed an end-to-end book delivery automation system for an external client, streamlining inventory management, printing workflows, and order fulfillment to optimize operational efficiency.\n\n\n\nPadauk Classroom — Director of Operations and Logistics (Oct 2024 - June 2025)\n\n\n\nManaged data entry and tracking for 200+ students and teachers enrolled in digital literacy and EdTech training programs, ensuring accurate and up-to-date records.\n\n\nImproved logistics planning by building and maintaining datasets on participant information, venue coordination, and transportation scheduling for 80+ educators in Mandalay.\n\n\nOrganized and maintained activity reports for 200+ participants, streamlining data for program evaluation and stakeholder reporting.\n\n\n\nThe United States Institute of Peace, Washington, DC — Summer Scholar (Jun 2024 - Aug 2024)\n\n\n\nConducted secondary data analysis from 10+ sources on Myanmar youth and former scam center workers in Shwe Kokko to document recruitment methods, financial pressures, and motivations.\n\n\nMapped relationships using research data in Excel spreadsheets, maintaining records and preparing summary reports for leadership review.\n\n\n\n\n\nInternational Exchanges\n\n\n\nYouth Environment Camp — National University of Singapore (2022)\n\n\nYSEALI Academic Fellowship — University of Nebraska Omaha (2023)\n\n\nYouth Ecosperity Dialogue — Singapore Management University (SMU) (2023)\n\n\nASEAN Seeds For the Future — Huawei (2024)\n\n\nSummer Scholar — United States Institute of Peace (2024)\n\n\nModel ASEAN Meeting Plus Australia — ASEAN Foundation (2024)\n\n\n\n\n\nExtracurricular Activities\n\n\n\nVice-president at Datalliance Club, Parami University — equipping students with skills and knowledge in data science.\n\n\nVolunteering at a school in Shan State to improve students’ understanding of data and data science (2023).\n\n\n\n\n\nSkills and Interests\n\n\n\nTechnical Skills: Research and Data Collection, Data Analysis and Visualization (MS Office, Python, SQL, R programming, Power BI), Data Management, Documentation & Reporting, Cloud & Collaboration Tools\n\n\nSoft Skills: Critical thinking, Communication and Organizational Skills, Problem Solving, Public Speaking, Adaptability\n\n\nLanguages: Burmese (native), English (proficient)\n\n\nInterest: Youth Empowerment, Digital Solutions, Educational Development, Volunteering"
+  },
+  {
+    "objectID": "about.html#title-about-me",
+    "href": "about.html#title-about-me",
+    "title": "About Me",
+    "section": "title: “About Me”",
+    "text": "title: “About Me”"
+  },
+  {
+    "objectID": "about.html#international-exchanges",
+    "href": "about.html#international-exchanges",
+    "title": "About Me",
+    "section": "International Exchanges",
+    "text": "International Exchanges\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **Youth Environment Camp at National University of Singapore**  \n  2022\n&lt;/div&gt;\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **YSEALI Academic Fellowship at University of Nebraska Omaha**  \n  2023\n&lt;/div&gt;\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **Youth Ecosperity Dialogue at Singapore Management University**  \n  2023\n&lt;/div&gt;\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **ASEAN Seeds For the Future at Huawei**  \n  2024\n&lt;/div&gt;\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **Summer Scholar at United States Institute of Peace**  \n  2024\n&lt;/div&gt;\n\n\n&lt;div class=\"timeline-content\"&gt;\n  **ASEAN Foundation Model ASEAN Meeting Plus Australia**  \n  2024\n&lt;/div&gt;"
+  },
+  {
+    "objectID": "about.html#skills-and-interests",
+    "href": "about.html#skills-and-interests",
+    "title": "About Me",
+    "section": "Skills and Interests",
+    "text": "Skills and Interests\n\nTechnical Skills\nResearch and Data Collection Data Analysis and Visualization (MS Office, Python, SQL, R programming, Power BI) Data Management Documentation & Reporting Cloud & Collaboration Tools\n\n\nSoft Skills\nCritical thinking Communication and Organizational Skills Problem Solving Public Speaking Adaptability\n\n\nLanguages\nBurmese (native) English (proficient)\n\n\nInterests\nYouth Empowerment Digital Solutions Educational Development Volunteering"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Contact Me\n\n\n\nEmail: mingthetpaing@parami.edu.mm\n\n\nLinkedIn: https://www.linkedin.com/in/ming-thet-paing-611401192/\n\n\nWhatsApp: +66-650083959\n\n\n\nGet In Touch\n\n\nIf you’d like to collaborate, discuss projects, or just say hi, feel free to reach out using any of the above methods. I look forward to connecting!"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ming Thet Paing",
+    "section": "",
+    "text": "Senior Student (Statistics & Data Science) · Data Analyst at Synergy Solutions\n\n\nInterests: Data Automation & Analysis, Machine Learning, Agentic AI, Text Mining"
+  },
+  {
+    "objectID": "index.html#get-to-know-me",
+    "href": "index.html#get-to-know-me",
+    "title": "Ming Thet Paing",
+    "section": "Get To Know Me",
+    "text": "Get To Know Me\nHello! I’m Ming Thet Paing, but feel free to call me Frederick.\nAs a senior pursuing a dual degree in Statistics and Data Science at Bard College and Parami University, I’m driven to turn complex data into solutions that deliver real results. Currently based in Vientiane, Laos, I work as a Data Analyst at Synergy Solutions, a mission-driven tech company dedicated to empowering Myanmar youth to deliver affordable, high-impact digital solutions for organizations.\n\n\n\n\nCollect\n\n\nWith both liberal arts and technical training, I conduct data collection through online and in-person surveys, focus group discussions, and interviews. Additionally, I am proficient in web-based data collection and text mining, leveraging Python tools such as NLTK, Selenium, BeautifulSoup, and Regex to systematically extract and process unstructured data from websites and online platforms.\n\n\n\n\nProcess\n\n\nMy work includes designing and optimizing data workflows for organizations, building efficient pipelines using Google Sheets, Apps Script, Microsoft Excel, and Power Automate. This includes consolidating and cleaning millions of data points from multiple sources, automating repetitive processes, and creating scalable systems ready for advanced analysis, reporting, and automation.\n\n\n\n\nAnalyze\n\n\nI perform in-depth analysis to uncover patterns and insights using pivot tables, advanced Excel functions, Power BI, and Python (pandas, matplotlib, seaborn, plotly). I have built interactive dashboards for stakeholders, enabling real-time comparison, trend monitoring, and data-driven decision-making through clear, impactful visualizations.\n\n\n\n\nImplement\n\n\nI have designed and implemented web applications that integrate Machine Learning, Natural Language Processing (NLP), and Agentic AI to solve real-world problems and practical solutions for education, environmental issues and cyber bullying. These projects include Agentic AI telegram chatbot for educational institutions, Trash classification Flaskapp and Cyber Bullying text classification on Hugging Face."
+  },
+  {
+    "objectID": "index.html#resume-cv",
+    "href": "index.html#resume-cv",
+    "title": "Ming Thet Paing",
+    "section": "Resume / CV",
+    "text": "Resume / CV\nSee CV/Resume Page"
+  }
+]

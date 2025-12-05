@@ -1,0 +1,64 @@
+---
+title: "CV / Resume"
+---
+
+<div class="cv-section">
+<h2>Education</h2>
+<p><strong>Parami University</strong></p>
+<p>Bachelor of Arts (BA) in Statistics and Data Science, GPA 3.6/4 (June 2026)</p>
+<p>Relevant Coursework: Programming with Python, Data Structure and Algorithm, Data Communication and Ethics, Data Management, Machine Learning</p>
+</div>
+
+<div class="cv-section">
+<h2>Experience</h2>
+
+<p><strong>Synergy Solutions</strong> — Director of Operations and Logistics (Aug 2025 - Present)</p>
+<ul>
+<li>Architected a comprehensive Google Workspace data pipeline using <strong>AppScript</strong> to automate scheduling and grade aggregation for 15 classes, processing over 50,000 data points to drive real-time decision-making via master dashboards.</li>
+<li>Engineered automated ETL processes to generate individual student portfolios, and flag data anomalies, significantly reducing administrative overhead for term reporting.</li>
+<li>Designed and deployed an end-to-end book delivery automation system for an external client, streamlining inventory management, printing workflows, and order fulfillment to optimize operational efficiency.</li>
+</ul>
+
+<p><strong>Padauk Classroom</strong> — Director of Operations and Logistics (Oct 2024 - June 2025)</p>
+<ul>
+<li>Managed data entry and tracking for 200+ students and teachers enrolled in digital literacy and EdTech training programs, ensuring accurate and up-to-date records.</li>
+<li>Improved logistics planning by building and maintaining datasets on participant information, venue coordination, and transportation scheduling for 80+ educators in Mandalay.</li>
+<li>Organized and maintained activity reports for 200+ participants, streamlining data for program evaluation and stakeholder reporting.</li>
+</ul>
+
+<p><strong>The United States Institute of Peace, Washington, DC</strong> — Summer Scholar (Jun 2024 - Aug 2024)</p>
+<ul>
+<li>Conducted secondary data analysis from 10+ sources on Myanmar youth and former scam center workers in Shwe Kokko to document recruitment methods, financial pressures, and motivations.</li>
+<li>Mapped relationships using research data in Excel spreadsheets, maintaining records and preparing summary reports for leadership review.</li>
+</ul>
+</div>
+
+<div class="cv-section">
+<h2>International Exchanges</h2>
+<ul>
+<li>Youth Environment Camp — <strong>National University of Singapore</strong> (2022)</li>
+<li>YSEALI Academic Fellowship — <strong>University of Nebraska Omaha</strong> (2023)</li>
+<li>Youth Ecosperity Dialogue — <strong>Singapore Management University (SMU)</strong> (2023)</li>
+<li>ASEAN Seeds For the Future — <strong>Huawei</strong> (2024)</li>
+<li>Summer Scholar — <strong>United States Institute of Peace</strong> (2024)</li>
+<li>Model ASEAN Meeting Plus Australia — <strong>ASEAN Foundation</strong> (2024)</li>
+</ul>
+</div>
+
+<div class="cv-section">
+<h2>Extracurricular Activities</h2>
+<ul>
+<li>Vice-president at <strong>Datalliance Club</strong>, <strong>Parami University</strong> — equipping students with skills and knowledge in data science.</li>
+<li>Volunteering at a school in Shan State to improve students’ understanding of data and data science (2023).</li>
+</ul>
+</div>
+
+<div class="cv-section">
+<h2>Skills and Interests</h2>
+<ul>
+<li><strong>Technical Skills:</strong> Research and Data Collection, Data Analysis and Visualization (MS Office, Python, SQL, R programming, Power BI), Data Management, Documentation & Reporting, Cloud & Collaboration Tools</li>
+<li><strong>Soft Skills:</strong> Critical thinking, Communication and Organizational Skills, Problem Solving, Public Speaking, Adaptability</li>
+<li><strong>Languages:</strong> Burmese (native), English (proficient)</li>
+<li><strong>Interest:</strong> Youth Empowerment, Digital Solutions, Educational Development, Volunteering</li>
+</ul>
+</div>

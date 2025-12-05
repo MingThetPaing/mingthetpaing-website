@@ -1,0 +1,56 @@
+---
+title: "Projects"
+---
+
+<h1 style="text-align:center; color:#1a73e8; margin-bottom: 40px;">Projects</h1>
+
+<div class="projects-grid">
+
+<div class="project-card">
+<h2><strong>Eda: AI-Powered Educational Assistant</strong></h2>
+<p>A Telegram chatbot that automates school administration, student support, and course scheduling with agentic AI for efficient educational management.</p>
+</div>
+
+<div class="project-card">
+<h2><strong>Solo Leveling Self-Improvement Gamification</strong></h2>
+<p>An interactive Python tool that turns personal goals into gamified missions with XP rewards and leveling to motivate self-improvement.</p>
+<a href="https://github.com/MingThetPaing/Project_Solo_Leveling" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Obesity Risk Prediction Web App</strong></h2>
+<p>A Streamlit app that predicts obesity risk from health inputs, offering quick insights for preventive wellness.</p>
+<a href="https://github.com/MingThetPaing/Obesity-Risk-Prediction" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Financial Transactions Analysis & Credit Limit Prediction</strong></h2>
+<p>A collaborative R project analyzing transaction data to uncover patterns and predict credit limits with visualizations.</p>
+<a href="https://github.com/AungKyawWin20/Financial-Transactions-Data-Analysis-Project" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Hateful Speech Detection with Flask</strong></h2>
+<p>A Flask web app for real-time detection of hateful comments to enhance online safety and moderation.</p>
+<a href="https://github.com/MingThetPaing/Hateful-Speech-Detection-with-Flask" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Flask Web App with KNN for Online Retail Dataset</strong></h2>
+<p>A machine learning app using KNN to analyze retail data for customer insights and predictions.</p>
+<a href="https://github.com/MingThetPaing/Flask-Web-App-with-KNN-for-Online-Retail-Dataset" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Scraping Flipkart Product Info Using Selenium</strong></h2>
+<p>A Selenium script automating the extraction of Flipkart product details for e-commerce research.</p>
+<a href="https://github.com/MingThetPaing/Scraping-Flipkart-Product-Info-Using-Selenium" target="_blank">View Project</a>
+</div>
+
+<div class="project-card">
+<h2><strong>Data Analysis and Visualization of Airbnb Rental Dataset</strong></h2>
+<p>A Python project exploring Airbnb listings to reveal pricing and location trends through visualizations.</p>
+<a href="https://github.com/MingThetPaing/Data-Analysis-and-Visualization-of-Airbnb-Rental-Dataset" target="_blank">View Project</a>
+</div>
+
+</div>

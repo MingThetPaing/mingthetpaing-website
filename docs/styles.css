@@ -1,0 +1,196 @@
+/* -------------------- General -------------------- */
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background-color: #f7faff;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------- Hero Section -------------------- */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.hero img {
+    width: 660px;            /* 3x bigger */
+    height: 660px;           /* keep square */
+    border-radius: 50%;      /* circular */
+    object-fit: cover;       /* fit nicely */
+    margin-bottom: 20px;
+    border: 16px solid #1a73e8;  /* thicker border */
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);  /* subtle shadow for prominence */
+}
+
+/* -------------------- Responsive -------------------- */
+@media (max-width: 1024px) {
+    .hero img {
+        width: 400px;
+        height: 400px;
+        border: 12px solid #1a73e8;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero img {
+        width: 250px;
+        height: 250px;
+        border: 8px solid #1a73e8;
+    }
+}
+
+.hero h1 {
+    font-size: 2.8em;
+    margin: 0.2em 0;
+    color: #1a73e8;
+}
+
+.hero p {
+    font-size: 1.1em;
+    margin: 0.2em 0;
+}
+
+/* -------------------- Cards / Info Blocks -------------------- */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    color: #1a73e8;
+    margin-bottom: 15px;
+}
+
+/* -------------------- Bold Fix -------------------- */
+strong, b {
+    font-weight: 700 !important;
+}
+
+/* -------------------- CV Section -------------------- */
+.cv-section {
+    max-width: 900px;
+    background-color: #ffffff;
+    padding: 25px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.cv-section h2 {
+    color: #1a73e8;
+    margin-bottom: 15px;
+}
+
+.cv-section ul {
+    margin-left: 20px;
+}
+
+.cv-section li {
+    margin-bottom: 8px;
+}
+
+/* -------------------- Links -------------------- */
+a {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* -------------------- Smooth Scroll -------------------- */
+html {
+    scroll-behavior: smooth;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (min-width: 768px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* -------------------- Projects Grid -------------------- */
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto 50px auto;
+}
+
+.project-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.project-card h2 {
+    color: #1a73e8;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: 15px;
+}
+
+.project-card a {
+    color: #ffffff;
+    background-color: #1a73e8;
+    padding: 8px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.project-card a:hover {
+    background-color: #1558b0;
+}
+
+/* -------------------- Responsive -------------------- */
+@media (min-width: 768px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* -------------------- Contact Card -------------------- */
+.contact-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    text-align: left;
+}
+
+.contact-card p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}

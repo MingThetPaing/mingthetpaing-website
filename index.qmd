@@ -1,0 +1,49 @@
+---
+title: "Ming Thet Paing"
+---
+
+<div class="hero">
+  <img src="images/Ming Thet Paing.jpeg" alt="Ming Thet Paing">
+  <h1><strong>Ming Thet Paing</strong></h1>
+  <p>Senior Student (Statistics & Data Science) · Data Analyst at <strong>Synergy Solutions</strong></p>
+  <p><em>Interests: <strong>Data Automation & Analysis</strong>, <strong>Machine Learning</strong>, <strong>Agentic AI</strong>, <strong>Text Mining</strong></em></p>
+</div>
+
+---
+
+## Get To Know Me
+
+Hello! I'm <strong>Ming Thet Paing</strong>, but feel free to call me <strong>Frederick</strong>.  
+As a senior pursuing a dual degree in <strong>Statistics and Data Science</strong> at <strong>Bard College</strong> and <strong>Parami University</strong>, I’m driven to turn complex data into solutions that deliver real results. Currently based in <strong>Vientiane, Laos</strong>, I work as a Data Analyst at <strong>Synergy Solutions</strong>, a mission-driven tech company dedicated to empowering Myanmar youth to deliver affordable, high-impact digital solutions for organizations.
+
+---
+
+<div class="cards">
+
+<div class="card">
+<h2>Collect</h2>
+<p>With both liberal arts and technical training, I conduct data collection through online and in-person surveys, focus group discussions, and interviews. Additionally, I am proficient in web-based data collection and text mining, leveraging <strong>Python</strong> tools such as <strong>NLTK</strong>, <strong>Selenium</strong>, <strong>BeautifulSoup</strong>, and <strong>Regex</strong> to systematically extract and process unstructured data from websites and online platforms.</p>
+</div>
+
+<div class="card">
+<h2>Process</h2>
+<p>My work includes designing and optimizing data workflows for organizations, building efficient pipelines using <strong>Google Sheets</strong>, <strong>Apps Script</strong>, <strong>Microsoft Excel</strong>, and <strong>Power Automate</strong>. This includes consolidating and cleaning millions of data points from multiple sources, automating repetitive processes, and creating scalable systems ready for advanced analysis, reporting, and automation.</p>
+</div>
+
+<div class="card">
+<h2>Analyze</h2>
+<p>I perform in-depth analysis to uncover patterns and insights using <strong>pivot tables</strong>, <strong>advanced Excel functions</strong>, <strong>Power BI</strong>, and <strong>Python (pandas, matplotlib, seaborn, plotly)</strong>. I have built interactive dashboards for stakeholders, enabling real-time comparison, trend monitoring, and data-driven decision-making through clear, impactful visualizations.</p>
+</div>
+
+<div class="card">
+<h2>Implement</h2>
+<p>I have designed and implemented web applications that integrate <strong>Machine Learning</strong>, <strong>Natural Language Processing (NLP)</strong>, and <strong>Agentic AI</strong> to solve real-world problems and practical solutions for education, environmental issues and cyber bullying. These projects include <strong>Agentic AI telegram chatbot</strong> for educational institutions, <strong>Trash classification Flaskapp</strong> and <strong>Cyber Bullying text classification on Hugging Face</strong>.</p>
+</div>
+
+</div>
+
+---
+
+## Resume / CV
+
+*See <strong>CV/Resume Page</strong>*
